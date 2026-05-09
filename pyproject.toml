@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-m2-assistant"
+version = "0.1.0"
+description = "A fully local voice assistant for a 16 GB MacBook M2 using Streamlit, MLX Whisper, Ollama, and macOS speech."
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = { text = "MIT" }
+authors = [{ name = "Local AI Engineer" }]
+dependencies = [
+  "mlx-whisper>=0.4,<1",
+  "streamlit>=1.49,<2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
