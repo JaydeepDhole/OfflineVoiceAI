@@ -247,3 +247,8 @@ streamlit run app.py --server.port 8502
 ### Memory pressure is high
 
 Close other memory-heavy apps before starting Ollama and Streamlit. The fixed context length is 4096 tokens to keep memory use predictable on a 16 GB M2.
+
+## Final Output
+
+<img width="1325" height="852" alt="Screenshot" src="https://github.com/user-attachments/assets/1473d7c0-09f9-41ce-ba0b-7ef137e8f873" />
+
